@@ -1,0 +1,18 @@
+# Студия «Трофей» — Настройки сервера и 301-редиректы со старых страниц
+AddDefaultCharset UTF-8
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Сохранение SEO-веса старых страниц studiotrofey.ru
+  RewriteRule ^services\.html$ /taxidermy.html [R=301,L]
+  RewriteRule ^gallery-(58|69)\.html$ /gallery.html?cat=heads [R=301,L]
+  RewriteRule ^gallery-59\.html$ /gallery.html?cat=rugs [R=301,L]
+  RewriteRule ^gallery-(61|63)\.html$ /gallery.html?cat=mounts [R=301,L]
+  RewriteRule ^gallery-(64|66|67)\.html$ /gallery.html?cat=interior [R=301,L]
+  RewriteRule ^gallery-(65|68)\.html$ /gallery.html?cat=birds-fish [R=301,L]
+  RewriteRule ^gallery-70\.html$ /gallery.html?cat=fur [R=301,L]
+  RewriteRule ^gallery-71\.html$ /about.html [R=301,L]
+  RewriteRule ^karta-sayta$ /index.html [R=301,L]
+</IfModule>
