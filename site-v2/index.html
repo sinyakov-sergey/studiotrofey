@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="ru" data-type="product" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Студия «Трофей»: авторская мебель из рогов и меха, скульптуры из камня и таксидермия</title>
+  <meta name="description" content="Мастерская «Трофей» в Воронеже (с 1998 г.): кресла, диваны, столы, люстры и бра из рогов и натурального меха, садовые скульптуры из каменного ковра, изготовление чучел и выделка шкур.">
+  <meta name="site-kind" content="other">
+  <meta name="page-type" content="product">
+  <meta name="theme-color" content="#f7f3ec">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/system.css">
+  <link rel="stylesheet" href="assets/ui/cards.css">
+  <link rel="stylesheet" href="assets/motion/motion.css">
+  <link rel="stylesheet" href="assets/layout/layout.css">
+  <link rel="stylesheet" href="assets/v2-custom.css">
+  <script>document.documentElement.classList.add('m-enter','m-enter-done')</script>
+  <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+  <link rel="modulepreload" href="assets/moments/moments.js">
+  <link rel="modulepreload" href="assets/moments/lib.js">
+  <link rel="modulepreload" href="assets/moments/photo-chapters/moment.js">
+  <link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+</head>
+<body>
+
+  <!-- ФИКСИРОВАННАЯ НАВИГАЦИЯ (system.css + layout.css) -->
+  <header class="nav">
+    <div class="wrap nav__bar">
+      <a class="skip-link" href="#top">Перейти к содержимому</a>
+      <a class="nav__logo" href="index.html">
+        <span class="mark" data-mark="ring" aria-hidden="true"></span>
+        Трофей
+        <span class="nav__brand-tag">Воронеж · с 1998 года</span>
+      </a>
+      <nav class="nav__links" aria-label="Основная навигация">
+        <div class="nav__item"><a class="nav__link" href="taxidermy.html#furniture-lighting">Мебель и люстры</a></div>
+        <div class="nav__item"><a class="nav__link" href="sculpture.html">Скульптура из камня</a></div>
+        <div class="nav__item"><a class="nav__link" href="taxidermy.html#full-mounts">Таксидермия и ковры</a></div>
+        <div class="nav__item"><a class="nav__link" href="gallery.html">Фотогалерея (45)</a></div>
+        <div class="nav__item"><a class="nav__link" href="about.html">О студии</a></div>
+        <div class="nav__item"><a class="nav__link" href="contacts.html">Контакты</a></div>
+      </nav>
+      <div class="nav__actions">
+        <a class="nav__phone" href="tel:+74732288308">+7 (473) 22-88-308</a>
+        <a class="btn btn--primary" href="#order">Рассчитать проект</a>
+      </div>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Меню">
+        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ПЕРВЫЙ ЭКРАН: HERO--PRODUCT С ИНТЕРАКТИВНОЙ СЦЕНОЙ ТРЁХ НАПРАВЛЕНИЙ -->
+    <section class="hero hero--product section--flow" data-enter data-stage-root aria-labelledby="hero-h" style="padding-top: 108px; padding-bottom: 56px;">
+      <div class="wrap">
+        <div class="hero-text hero__in">
+          <div class="hero__head">
+            <div>
+              <p class="t-label" style="margin-bottom: 10px; color: var(--p-accent);">Авторская мастерская в Воронеже · работаем с 1998 года</p>
+              <h1 id="hero-h">Охотничий интерьер, каменная скульптура и таксидермия</h1>
+              <p class="hero__lead">Создаём кресла, диваны, столы, люстры и бра из натурального меха и рогов, уличные и домашние скульптуры из каменного ковра, чучела и трофейные головы.</p>
+            </div>
+            <div class="hero-controls-bar">
+              <div class="stage-switcher" role="tablist" aria-label="Переключение витрины направлений">
+                <button type="button" class="stage-tab is-active" role="tab" aria-selected="true" data-stage-tab="furniture">01. Мебель и люстры</button>
+                <button type="button" class="stage-tab" role="tab" aria-selected="false" data-stage-tab="sculpture">02. Каменная скульптура</button>
+                <button type="button" class="stage-tab" role="tab" aria-selected="false" data-stage-tab="taxidermy">03. Таксидермия и ковры</button>
+              </div>
+              <div class="btn-row" style="margin: 0;">
+                <a class="btn btn--primary" href="#order">Рассчитать проект</a>
+                <a class="btn btn--secondary" href="gallery.html">Все 45 работ в галерее</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Интерактивная сцена первого экрана -->
+          <div class="v2-hero-stage" style="margin-top: 28px;">
+            <!-- Слайд 1: Мебель, столы и люстры -->
+            <div class="v2-hero-slide is-active" data-stage-slide="furniture">
+              <div class="v2-hero-frame">
+                <img src="assets/img/taxidermy/sofa-wolf-new.jpg" alt="Диван из натуральных шкур волка с объёмными головами на подлокотниках" fetchpriority="high">
+              </div>
+              <div class="v2-hero-frame v2-hero-frame--contain">
+                <img src="assets/img/taxidermy/chair-antler-front.jpg" alt="Авторское тронное кресло из массива дерева, рогов и меха медведя">
+              </div>
+            </div>
+
+            <!-- Слайд 2: Скульптуры из каменного ковра -->
+            <div class="v2-hero-slide" data-stage-slide="sculpture">
+              <div class="v2-hero-frame">
+                <img src="assets/img/sculpture/white-deer.jpg" alt="Садовая скульптура белого оленя из каменного ковра">
+              </div>
+              <div class="v2-hero-frame v2-hero-frame--contain">
+                <img src="assets/img/sculpture/beaver-tray.jpg" alt="Компактная скульптура Бобр с подносом из каменного ковра">
+              </div>
+            </div>
+
+            <!-- Слайд 3: Таксидермия и ковры -->
+            <div class="v2-hero-slide" data-stage-slide="taxidermy">
+              <div class="v2-hero-frame">
+                <img src="assets/img/taxidermy/mount-wolf.jpg" alt="Чучело волка в полный рост на каменном основании">
+              </div>
+              <div class="v2-hero-frame">
+                <img src="assets/img/taxidermy/trophy-head-main.jpg" alt="Трофейная голова лося на резном деревянном медальоне">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- МОМЕНТ 1 (DESIGN-TASTE-FRONTEND): PHOTO-CHAPTERS — ИСТОРИЯ В 4 ГЛАВАХ ПРИ СКРОЛЛЕ -->
+    <section class="section" id="chapters" data-moment="photo-chapters" aria-labelledby="chapters-h">
+      <div class="wrap mo-ph">
+        <div class="mo-ph__head">
+          <h2 id="chapters-h">Четыре ремесла одной мастерской. <span class="muted">От каминного зала до загородного парка.</span></h2>
+          <p>Каждое изделие собирается вручную в единственном экземпляре: рисунок натурального меха, изгиб рога и пластика скульптуры не повторяются.</p>
+        </div>
+        <ol class="mo-ph__list">
+          <li class="mo-ph__ch">
+            <figure class="mo-ph__pic"><img src="assets/img/taxidermy/furn-08.jpg" alt="Журнальный стол со стеклянной столешницей и чучелами двух волков в комплекте с креслом" width="1280" height="960"></figure>
+            <h3>Гарнитуры мебели для охотничьего зала</h3>
+            <p>Диваны и кресла из шкур медведя и волка, журнальные столы со стеклом и круглые резные столы из дуба, рогов и копыт.</p>
+          </li>
+          <li class="mo-ph__ch">
+            <figure class="mo-ph__pic"><img src="assets/img/taxidermy/chandelier-antler-dome.jpg" alt="Потолочная люстра-плафон в обрамлении натуральных оленьих рогов" width="960" height="1280"></figure>
+            <h3>Люстры, торшеры, светильники и бра из рогов</h3>
+            <p>Потолочные и подвесные люстры на цепях из рогов оленя и лося, напольные торшеры с деревянными фонарями и настенные бра с мягкой подсветкой.</p>
+          </li>
+          <li class="mo-ph__ch">
+            <figure class="mo-ph__pic"><img src="assets/img/sculpture/lion.jpg" alt="Скульптура льва из двухцветного каменного ковра" width="1080" height="1261"></figure>
+            <h3>Скульптуры из каменного ковра для сада и дома</h3>
+            <p>Монолитная смесь каменной крошки и прочного полимера: от компактного бобра с подносом и столика с белым медведем до крупных садовых композиций.</p>
+          </li>
+          <li class="mo-ph__ch">
+            <figure class="mo-ph__pic"><img src="assets/img/taxidermy/head-roe.jpg" alt="Трофейная голова благородного оленя на резном дубовом медальоне" width="600" height="800"></figure>
+            <h3>Классическая таксидермия и выделка шкур с 1998 года</h3>
+            <p>Изготовление чучел зверей и птиц с научной анатомической точностью, трофейные головы на резных медальонах, ковры и меховые покрывала.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- РАЗДЕЛ 1: АВТОРСКАЯ МЕБЕЛЬ, СТОЛЫ, ЛЮСТРЫ, ТОРШЕРЫ И БРА -->
+    <section class="section section--flow ground-surface" id="furniture" data-v2-filter-root aria-labelledby="furn-h">
+      <div class="wrap">
+        <div class="section-head" style="margin-bottom: 32px;">
+          <h2 id="furn-h">Мебель, столы и свет для мужского интерьера. <span class="muted">Можно собрать единый комплект: диван + кресла + столик + люстра и бра из рога.</span></h2>
+        </div>
+
+        <div class="v2-filter-bar">
+          <div class="v2-tabs" role="tablist" aria-label="Категории мебели и света">
+            <button type="button" class="v2-tab is-active" data-v2-filter="all">Вся мебель и свет (12)</button>
+            <button type="button" class="v2-tab" data-v2-filter="seating">Кресла и диваны</button>
+            <button type="button" class="v2-tab" data-v2-filter="tables">Столы и столики</button>
+            <button type="button" class="v2-tab" data-v2-filter="light">Люстры, торшеры, бра</button>
+          </div>
+          <a class="link" href="taxidermy.html#furniture-lighting">Открыть весь каталог мебели (15)</a>
+        </div>
+
+        <div class="v2-catalog-grid">
+          <!-- 1 -->
+          <button type="button" class="v2-card" data-v2-card data-v2-cat="seating"
+            data-title="Тронное кресло из массива дерева, рогов и меха медведя" data-badge="Кресла из рогов и меха"
+            data-desc="Подлокотники из оленьих рогов, основание из лосиного рога, резная спинка с медведями и обивка из натурального меха бурого медведя.">
+            <div class="v2-card__pic v2-card__pic--contain-light">
+              <img src="assets/img/taxidermy/chair-antler-front.jpg" alt="Тронное кресло из массива дерева, рогов и меха медведя" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Кресла</span><span>Цена по запросу</span></div>
+              <h3 class="v2-card__title">Кресло из рогов и меха медведя</h3>
+              <p class="v2-card__desc">Каркас из рогов лося и оленя, резной массив дуба и густой мех.</p>
+            </div>
+          </button>
+
+          <!-- 2 -->
+          <button type="button" class="v2-card" data-v2-card data-v2-cat="seating"
+            data-title="Клубное кресло из цельной шкуры бурого медведя" data-badge="Кресла из меха"
+            data-desc="Глубокое кресло на деревянном подиуме из цельной шкуры бурого медведя с объёмной ревущей головой и когтями.">
+            <div class="v2-card__pic v2-card__pic--contain-dark">
+              <img src="assets/img/taxidermy/chair-bear-club.jpg" alt="Клубное кресло из шкуры бурого медведя" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Кресла</span><span>Цена по запросу</span></div>
+              <h3 class="v2-card__title">Клубное кресло «Бурый медведь»</h3>
+              <p class="v2-card__desc">Цельная шкура медведя с объёмной головой и когтями на подлокотниках.</p>
+            </div>
+          </button>
+
+          <!-- 3 -->
+          <button type="button" class="v2-card" data-v2-card data-v2-cat="seating"
+            data-title="Диван из натуральных шкур волка с объёмными головами" data-badge="Диваны"
+            data-desc="Мягкий диван для каминной комнаты или охотничьего зала, обитый выделанными шкурами волка с объёмными головами.">
+            <div class="v2-card__pic">
+              <img src="assets/img/taxidermy/sofa-wolf-new.jpg" alt="Диван из натуральных шкур волка" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Диваны</span><span>Цена по запросу</span></div>
+              <h3 class="v2-card__title">Диван из шкур волка</h3>
+              <p class="v2-card__desc">Для каминного зала; собирается в гарнитур с парными креслами.</p>
+            </div>
+          </button>
+
+          <!-- 4 -->
+          <button type="button" class="v2-card" data-v2-card data-v2-cat="seating"
+            data-title="Монументальное кресло-трон с бурым медведем в полный рост" data-badge="Кресла-троны"
+            data-desc="Высокое тронное кресло с полноразмерным бурым медведем, возвышающимся над спинкой.">
+            <div class="v2-card__pic v2-card__pic--contain-light">
+              <img src="assets/img/taxidermy/chair-bear-tall.jpg" alt="Высокое кресло-трон с бурым медведем" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Кресла-троны</span><span>Цена по запросу</span></div>
+              <h3 class="v2-card__title">Кресло-трон с медведем</h3>
+              <p class="v2-card__desc">Полноразмерная фигура бурого медведя и глубокая меховая посадка.</p>
+            </div>
+          </button>
+
+          <!-- 5 -->
+          <button type="button" class="v2-card" data-v2-card data-v2-cat="tables"
+            data-title="Журнальный столик «Бурый медведь» со стеклянной столешницей" data-badge="Столы и столики"
+            data-desc="Бурый медведь на деревянном подиуме удерживает четырьмя лапами столешницу из закалённого стекла.">
+            <div class="v2-card__pic">
+              <img src="assets/img/taxidermy/table-bear-glass.jpg" alt="Журнальный столик с бурым медведем и стеклянной столешницей" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Столы</span><span>Цена по запросу</span></div>
+              <h3 class="v2-card__title">Столик «Медведь со стеклом»</h3>
+              <p class="v2-card__desc">Овальная столешница из закалённого стекла на лапах медведя.</p>
+            </div>
+          </button>
+
+          <!-- 6 -->
+          <button type="button" class="v2-card" data-v2-card data-v2-cat="tables"
+            data-title="Круглый резной охотничий стол из массива дуба, рогов и копыт" data-badge="Столы"
+            data-desc="Столешница из массива дерева с резьбой дубовых листьев по царге и подстольем из оленьих рогов и ножек косули.">
+            <div class="v2-card__pic">
+              <img src="assets/img/taxidermy/table-carved-full.jpg" alt="Круглый резной стол из массива дерева, рогов и копыт" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Столы</span><span>Цена по запросу</span></div>
+              <h3 class="v2-card__title">Круглый резной стол с рогами</h3>
+              <p class="v2-card__desc">Ручная резьба по дубу, натуральные оленьи рога и копыта.</p>
+            </div>
+          </button>
+
+          <!-- 7 -->
+          <button type="button" class="v2-card" data-v2-card data-v2-cat="tables"
+            data-title="Журнальный стол со стеклянной столешницей и парой волков" data-badge="Столы и комплекты"
+            data-desc="Овальный стеклянный стол с парой волков в движении на дубовом подиуме в комплекте с креслом из шкур волка.">
+            <div class="v2-card__pic">
+              <img src="assets/img/taxidermy/furn-08.jpg" alt="Журнальный стол с парой волков и кресло" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Комплекты мебели</span><span>Цена по запросу</span></div>
+              <h3 class="v2-card__title">Стол с парой волков и кресло</h3>
+              <p class="v2-card__desc">Динамичная композиция под стеклом на основании из массива дуба.</p>
+            </div>
+          </button>
+
+          <!-- 8 -->
+          <button type="button" class="v2-card" data-v2-card data-v2-cat="light"
+            data-title="Потолочная люстра-плафон в обрамлении оленьих рогов" data-badge="Люстры"
+            data-desc="Потолочная люстра с матовым плафоном в венце из натуральных переплетённых оленьих рогов и дерева.">
+            <div class="v2-card__pic">
+              <img src="assets/img/taxidermy/chandelier-antler-dome.jpg" alt="Потолочная люстра в обрамлении оленьих рогов" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Люстры</span><span>Цена по запросу</span></div>
+              <h3 class="v2-card__title">Потолочная люстра из рогов</h3>
+              <p class="v2-card__desc">Центральный плафон в обрамлении ветвистых оленьих рогов.</p>
+            </div>
+          </button>
+
+          <!-- 9 -->
+          <button type="button" class="v2-card" data-v2-card data-v2-cat="light"
+            data-title="Подвесная люстра на цепях из рогов благородного оленя" data-badge="Люстры"
+            data-desc="Многорожковая подвесная люстра из рогов оленя на цепях с 6 лампами-свечами и скрытой проводкой.">
+            <div class="v2-card__pic">
+              <img src="assets/img/taxidermy/light-service.jpg" alt="Подвесная люстра из рогов оленя на цепях" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Люстры</span><span>Цена по запросу</span></div>
+              <h3 class="v2-card__title">Люстра из рогов на цепях</h3>
+              <p class="v2-card__desc">Шесть свечей в латунных патронах на натуральных рогах оленя.</p>
+            </div>
+          </button>
+
+          <!-- 10 -->
+          <button type="button" class="v2-card" data-v2-card data-v2-cat="light"
+            data-title="Напольный торшер-светильник из рогов с деревянным фонарём" data-badge="Торшеры"
+            data-desc="Высокий напольный торшер из оленьих рогов с резным деревянным абажуром-фонарём.">
+            <div class="v2-card__pic v2-card__pic--contain-dark">
+              <img src="assets/img/taxidermy/floor-lamp-antler.jpg" alt="Напольный торшер из оленьих рогов" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Торшеры и свет</span><span>Цена по запросу</span></div>
+              <h3 class="v2-card__title">Напольный торшер из рогов</h3>
+              <p class="v2-card__desc">Устойчивая опора из рогов и тёплый деревянный фонарь.</p>
+            </div>
+          </button>
+
+          <!-- 11 -->
+          <button type="button" class="v2-card" data-v2-card data-v2-cat="light"
+            data-title="Настенное бра из рога лося с тёплой подсветкой" data-badge="Настенные бра"
+            data-desc="Настенное бра из натурального лосиного рога, создающее мягкий световой ореол на стене.">
+            <div class="v2-card__pic">
+              <img src="assets/img/taxidermy/sconce-moose-lit.jpg" alt="Настенное бра из рога лося с подсветкой" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Бра</span><span>Цена по запросу</span></div>
+              <h3 class="v2-card__title">Настенное бра из рога лося</h3>
+              <p class="v2-card__desc">Мягкая контурная подсветка для каминного зала или спальни.</p>
+            </div>
+          </button>
+
+          <!-- 12 -->
+          <button type="button" class="v2-card" data-v2-card data-v2-cat="light"
+            data-title="Настенное бра-факел на резном дубовом щите" data-badge="Настенные бра"
+            data-desc="Авторское бра в форме факела из резного массива дуба с листьями и декором из меха.">
+            <div class="v2-card__pic v2-card__pic--contain-light">
+              <img src="assets/img/taxidermy/sconce-torch-carved.jpg" alt="Настенное бра-факел из резного дуба" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Бра</span><span>Цена по запросу</span></div>
+              <h3 class="v2-card__title">Бра-факел на резном щите</h3>
+              <p class="v2-card__desc">Резной дубовый лист и натуральный мех в охотничьем стиле.</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- РАЗДЕЛ 2: НОВОЕ НАПРАВЛЕНИЕ — СКУЛЬПТУРЫ ИЗ КАМЕННОГО КОВРА (DARK BAND) -->
+    <section class="section section--flow ground-inverse" id="sculptures" data-v2-filter-root aria-labelledby="sc-h">
+      <div class="wrap">
+        <div class="section-head" style="margin-bottom: 32px;">
+          <h2 id="sc-h">Садовые и интерьерные скульптуры из каменного ковра. <span class="muted">Смесь каменной крошки и прочного полимера: от компактного бобра с подносом до крупных садовых композиций.</span></h2>
+        </div>
+
+        <div class="v2-filter-bar">
+          <div class="v2-tabs" role="tablist" aria-label="Категории каменных скульптур">
+            <button type="button" class="v2-tab is-active" data-v2-filter="all">Избранные скульптуры (8)</button>
+            <button type="button" class="v2-tab" data-v2-filter="compact">Компактные с подносом и столики</button>
+            <button type="button" class="v2-tab" data-v2-filter="garden">Крупные садовые звери</button>
+          </div>
+          <a class="link" href="sculpture.html" style="color: var(--p-inv-ink);">Смотреть все 16 скульптур и технологию</a>
+        </div>
+
+        <div class="v2-catalog-grid v2-catalog-grid--4">
+          <!-- 1. Бобр с подносом -->
+          <button type="button" class="v2-card" data-v2-card data-v2-cat="compact"
+            data-title="Компактная скульптура «Бобр с подносом»" data-badge="Каменный ковёр · Компактный формат"
+            data-desc="Фигура бобра с монолитным каменным подносом в лапах — для кашпо с растением, ключей или аксессуаров у входа.">
+            <div class="v2-card__pic v2-card__pic--contain-light">
+              <img src="assets/img/sculpture/beaver-tray.jpg" alt="Скульптура Бобр с подносом из каменного ковра" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>С подносом</span><span>Цена по запросу</span></div>
+              <h3 class="v2-card__title">Бобр с подносом</h3>
+              <p class="v2-card__desc">Компактная фигура для прихожей, террасы или сада.</p>
+            </div>
+          </button>
+
+          <!-- 2. Белка с подносом -->
+          <button type="button" class="v2-card" data-v2-card data-v2-cat="compact"
+            data-title="Интерьерная скульптура «Белка с подносом»" data-badge="Каменный ковёр · Компактный формат"
+            data-desc="Фигура белки из светлой каменной крошки с подносом для сервировки или декора.">
+            <div class="v2-card__pic v2-card__pic--contain-light">
+              <img src="assets/img/sculpture/squirrel-tray.jpg" alt="Скульптура Белка с подносом из каменного ковра" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>С подносом</span><span>Цена по запросу</span></div>
+              <h3 class="v2-card__title">Белка с подносом</h3>
+              <p class="v2-card__desc">Белая каменная крошка и полимер; для дома и патио.</p>
+            </div>
+          </button>
+
+          <!-- 3. Столик Белый медведь -->
+          <button type="button" class="v2-card" data-v2-card data-v2-cat="compact"
+            data-title="Журнальный столик «Белый медведь» со стеклянной столешницей" data-badge="Каменный ковёр · Столик"
+            data-desc="Белый медведь из каменного ковра удерживает четырьмя лапами круглую столешницу из закалённого стекла.">
+            <div class="v2-card__pic">
+              <img src="assets/img/sculpture/polar-bear-table.jpg" alt="Столик Белый медведь из каменного ковра" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Скульптура-столик</span><span>Цена по запросу</span></div>
+              <h3 class="v2-card__title">Столик «Белый медведь»</h3>
+              <p class="v2-card__desc">Фактурный каменный ковёр и круглое закалённое стекло.</p>
+            </div>
+          </button>
+
+          <!-- 4. Белый олень -->
+          <button type="button" class="v2-card" data-v2-card data-v2-cat="garden"
+            data-title="Садовая скульптура «Белый олень»" data-badge="Каменный ковёр · Сад"
+            data-desc="Благородный олень с ветвистыми рогами из белой каменной крошки на монолитном постаменте.">
+            <div class="v2-card__pic">
+              <img src="assets/img/sculpture/white-deer.jpg" alt="Садовая скульптура белого оленя" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Садовый масштаб</span><span>Цена по запросу</span></div>
+              <h3 class="v2-card__title">Белый олень</h3>
+              <p class="v2-card__desc">Светлая минеральная фактура, устойчивая к морозу и солнцу.</p>
+            </div>
+          </button>
+
+          <!-- 5. Лев -->
+          <button type="button" class="v2-card" data-v2-card data-v2-cat="garden"
+            data-title="Скульптура «Лев» из двухцветного каменного ковра" data-badge="Каменный ковёр · Сад"
+            data-desc="Сидящий лев с контрастной тёмно-коричневой гривой и золотисто-песочным корпусом.">
+            <div class="v2-card__pic">
+              <img src="assets/img/sculpture/lion.jpg" alt="Скульптура льва из каменного ковра" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Садовый масштаб</span><span>Цена по запросу</span></div>
+              <h3 class="v2-card__title">Лев</h3>
+              <p class="v2-card__desc">Двухцветная ручная раскладка натуральной каменной крошки.</p>
+            </div>
+          </button>
+
+          <!-- 6. Медведь на задних лапах -->
+          <button type="button" class="v2-card" data-v2-card data-v2-cat="garden"
+            data-title="Медведь в полный рост на задних лапах" data-badge="Каменный ковёр · Сад"
+            data-desc="Монументальная фигура ревущего медведя на каменном постаменте для загородного участка.">
+            <div class="v2-card__pic">
+              <img src="assets/img/sculpture/bear-standing.jpg" alt="Скульптура стоящего медведя из каменного ковра" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Садовый масштаб</span><span>Цена по запросу</span></div>
+              <h3 class="v2-card__title">Медведь в полный рост</h3>
+              <p class="v2-card__desc">Вертикальная доминанта участка на монолитном пьедестале.</p>
+            </div>
+          </button>
+
+          <!-- 7. Слон -->
+          <button type="button" class="v2-card" data-v2-card data-v2-cat="garden"
+            data-title="Садовая скульптура «Слон»" data-badge="Каменный ковёр · Парк"
+            data-desc="Крупная парковая скульптура слона с поднятым хоботом и белыми бивнями.">
+            <div class="v2-card__pic">
+              <img src="assets/img/sculpture/elephant.jpg" alt="Садовая скульптура слона из каменного ковра" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Парковый масштаб</span><span>Цена по запросу</span></div>
+              <h3 class="v2-card__title">Садовый слон</h3>
+              <p class="v2-card__desc">Монолитная всепогодная поверхность для газонов и парков.</p>
+            </div>
+          </button>
+
+          <!-- 8. Чёрная пантера -->
+          <button type="button" class="v2-card" data-v2-card data-v2-cat="garden"
+            data-title="Скульптура «Чёрная пантера на камне»" data-badge="Каменный ковёр · Сад"
+            data-desc="Крадущаяся пантера из тёмно-графитовой каменной крошки для рокариев и ландшафтных композиций.">
+            <div class="v2-card__pic">
+              <img src="assets/img/sculpture/panther.jpg" alt="Скульптура чёрной пантеры из каменного ковра" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Садовый масштаб</span><span>Цена по запросу</span></div>
+              <h3 class="v2-card__title">Чёрная пантера</h3>
+              <p class="v2-card__desc">Тёмная базальтовая крошка и выразительная пластика шага.</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- МОМЕНТ 2 (DESIGN-TASTE-FRONTEND): WORD-HIGHLIGHT — СЛОВО ЗА СЛОВОМ ПРИ СКРОЛЛЕ -->
+    <section class="section statement" id="philosophy" data-moment="word-highlight" aria-label="О подходе студии">
+      <div class="wrap">
+        <p class="t-label">Мастерская в Воронеже с 1998 года</p>
+        <p class="mo-wh__text">С 1998 года мы изучаем анатомию, пластику и характер диких животных. Поэтому каждое кресло из рогов, каждый охотничий трофей и каждая каменная скульптура создаются <strong>в единственном экземпляре</strong> под ваш дом и сад.</p>
+      </div>
+    </section>
+
+    <!-- РАЗДЕЛ 3: ТАКСИДЕРМИЯ, ТРОФЕЙНЫЕ ГОЛОВЫ, ВЫДЕЛКА ШКУР И КОВРЫ -->
+    <section class="section section--flow" id="taxidermy" aria-labelledby="tax-h">
+      <div class="wrap">
+        <div class="section-head" style="margin-bottom: 32px;">
+          <h2 id="tax-h">Классическая таксидермия и выделка шкур. <span class="muted">Чучела зверей и птиц в полный рост, трофейные головы на медальонах и ковры из шкур.</span></h2>
+        </div>
+
+        <div class="v2-catalog-grid v2-catalog-grid--4">
+          <button type="button" class="v2-card" data-v2-card
+            data-title="Чучело волка в полный рост на камне" data-badge="Чучела животных"
+            data-desc="Изготовление чучел хищников и копытных в полный рост с достоверной анатомией и мимикой.">
+            <div class="v2-card__pic">
+              <img src="assets/img/taxidermy/mount-wolf.jpg" alt="Чучело волка в полный рост" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Чучела в полный рост</span><span>По запросу</span></div>
+              <h3 class="v2-card__title">Волк на каменном подиуме</h3>
+              <p class="v2-card__desc">Одиночные трофеи и сюжетные композиции из дикой природы.</p>
+            </div>
+          </button>
+
+          <button type="button" class="v2-card" data-v2-card
+            data-title="Трофейная голова благородного оленя на резном медальоне" data-badge="Трофейные головы"
+            data-desc="Оформление трофейных голов лося, оленя, косули и кабана на резных дубовых медальонах.">
+            <div class="v2-card__pic">
+              <img src="assets/img/taxidermy/head-roe.jpg" alt="Трофейная голова благородного оленя на медальоне" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Трофейные головы</span><span>По запросу</span></div>
+              <h3 class="v2-card__title">Благородный олень на щите</h3>
+              <p class="v2-card__desc">Медальоны ручной резьбы из массива дуба и ясеня.</p>
+            </div>
+          </button>
+
+          <button type="button" class="v2-card" data-v2-card
+            data-title="Трофейная голова дикого кабана (вепря)" data-badge="Трофейные головы"
+            data-desc="Трофейная голова кабана с открытой пастью и крупными клыками на деревянном медальоне.">
+            <div class="v2-card__pic">
+              <img src="assets/img/taxidermy/head-deer.jpg" alt="Трофейная голова дикого кабана (вепря)" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Трофейные головы</span><span>По запросу</span></div>
+              <h3 class="v2-card__title">Дикий кабан (вепрь)</h3>
+              <p class="v2-card__desc">Детальная проработка пасти, клыков и шерсти на щите.</p>
+            </div>
+          </button>
+
+          <button type="button" class="v2-card" data-v2-card
+            data-title="Ковёр из шкуры рыжей лисы с объёмной головой" data-badge="Выделка и ковры"
+            data-desc="Фабричная выделка шкур, пошив ковров с объёмной головой и больших меховых покрывал.">
+            <div class="v2-card__pic">
+              <img src="assets/img/taxidermy/tanning-furs.jpg" alt="Ковёр из шкуры рыжей лисы с объёмной головой" loading="lazy">
+            </div>
+            <div class="v2-card__body">
+              <div class="v2-card__meta"><span>Выделка и ковры</span><span>По запросу</span></div>
+              <h3 class="v2-card__title">Ковры и покрывала из шкур</h3>
+              <p class="v2-card__desc">Медведь, волк, лиса, олень и кабан на двойной суконной подкладке.</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ФОРМА РАСЧЁТА И КОНТАКТЫ -->
+    <section class="section section--flow ground-surface" id="order" aria-labelledby="order-h">
+      <div class="wrap grid grid--top">
+        <div class="span-5">
+          <div class="section-head">
+            <h2 id="order-h">Набросаем вариант и посчитаем стоимость. <span class="muted">Ответим в течение рабочего дня.</span></h2>
+            <p>Расскажите, что вас заинтересовало: комплект мебели и люстра из рогов, садовая скульптура из каменного ковра или изготовление охотничьего трофея.</p>
+          </div>
+          <ul class="rows" style="margin-top: 24px;">
+            <li>
+              <span class="rows__name">Городской телефон<small>Понедельник – пятница, 9:00–17:00</small></span>
+              <span class="rows__value"><a class="link" href="tel:+74732288308">+7 (473) 22-88-308</a></span>
+            </li>
+            <li>
+              <span class="rows__name">Мессенджер MAX<small>Владимир, студия «Трофей»</small></span>
+              <span class="rows__value"><a class="link" href="tel:+79192339911">+7 (919) 233-99-11</a></span>
+            </li>
+            <li>
+              <span class="rows__name">Мобильный телефон<small>Консультация и приём трофеев</small></span>
+              <span class="rows__value"><a class="link" href="tel:+79036539900">+7 (903) 653-99-00</a></span>
+            </li>
+            <li>
+              <span class="rows__name">Адрес мастерской<small>Район студгородка ВПИ (доп. ориентир: ул. Тимирязева, 12)</small></span>
+              <span class="rows__value">Воронеж, ул. Хвойный массив, 15а</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="span-6 start-7">
+          <form class="v2-form-card" data-v2-form aria-label="Форма расчёта проекта">
+            <div class="v2-field-grid">
+              <div class="v2-field">
+                <label for="v2-name">Ваше имя *</label>
+                <input class="v2-input" id="v2-name" name="name" type="text" required placeholder="Как к вам обращаться">
+              </div>
+              <div class="v2-field">
+                <label for="v2-phone">Телефон для связи *</label>
+                <input class="v2-input" id="v2-phone" name="phone" type="tel" required placeholder="+7 (___) ___-__-__">
+              </div>
+            </div>
+            <div class="v2-field">
+              <label for="v2-dir">Направление</label>
+              <select class="v2-input" id="v2-dir" name="direction">
+                <option value="Мебель, столы, люстры, бра из рогов и меха">Мебель: кресла, диваны, столы, люстры, бра</option>
+                <option value="Скульптуры из каменного ковра">Садовые и интерьерные скульптуры из каменного ковра</option>
+                <option value="Таксидермия, трофейные головы, выделка и ковры">Таксидермия, трофейные головы, выделка и ковры</option>
+                <option value="Партнёрство для дизайнера">Сотрудничество для ландшафтного дизайнера / архитектора</option>
+              </select>
+            </div>
+            <div class="v2-field">
+              <label for="v2-msg">Опишите идею или задачу</label>
+              <textarea class="v2-input" id="v2-msg" name="message" rows="4" placeholder="Какое изделие, животное или размер вас интересует"></textarea>
+            </div>
+            <button class="btn btn--primary" type="submit" style="width: 100%;">Запросить расчёт и сроки</button>
+            <p data-v2-status hidden style="margin-top: 14px; font-weight: 500; color: var(--p-accent);"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ПОДВАЛ (system.css closing footer) -->
+  <footer class="footer closing footer--visit section--flow" id="contact" aria-labelledby="close-h">
+    <div class="wrap">
+      <div class="closing__cta close--type">
+        <div class="section-head">
+          <h2 id="close-h">Студия «Трофей» в Воронеже</h2>
+          <p class="t-lead">Работаем с заказчиками из Воронежа, Белгорода, Курска, Липецка, Тамбова, Москвы и Юга России.</p>
+        </div>
+        <a class="btn btn--primary btn--xl" href="contacts.html">
+          Связаться с мастерской
+          <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg>
+        </a>
+      </div>
+      <div class="closing__links">
+        <div class="grid">
+          <div class="span-6 stack-4">
+            <address class="footer__address">г. Воронеж, ул. Хвойный массив, 15а · ул. Тимирязева, 12</address>
+            <p>
+              <a class="link" href="tel:+74732288308">+7 (473) 22-88-308</a> ·
+              <a class="link" href="tel:+79192339911">MAX: +7 (919) 233-99-11</a> ·
+              <a class="link" href="tel:+79036539900">+7 (903) 653-99-00</a>
+            </p>
+          </div>
+          <div class="span-6 start-7 stack-4">
+            <h4>Разделы сайта</h4>
+            <dl class="hours">
+              <dt><a class="link" href="taxidermy.html#furniture-lighting">Мебель и люстры</a></dt><dd>Кресла, диваны, столы, торшеры, бра</dd>
+              <dt><a class="link" href="sculpture.html">Скульптура из камня</a></dt><dd>16 образов из каменного ковра</dd>
+              <dt><a class="link" href="gallery.html">Фотогалерея</a></dt><dd>Все 45 работ мастерской</dd>
+            </dl>
+          </div>
+        </div>
+        <div class="footer__legal">
+          <span>&copy; 1998–2026 Студия «Трофей» (Версия дизайна v2 · Design Taste Frontend)</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- МОБИЛЬНАЯ ПАНЕЛЬ БЫСТРЫХ ДЕЙСТВИЙ -->
+  <nav class="actionbar" aria-label="Быстрые действия">
+    <a class="btn btn--secondary" href="tel:+74732288308">Позвонить</a>
+    <a class="btn btn--primary" href="#order">Рассчитать проект</a>
+  </nav>
+
+  <!-- ЛАЙТБОКС ПРОСМОТРА РАБОТ -->
+  <div class="v2-lightbox" id="v2-lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр работы">
+    <div class="v2-lightbox__box">
+      <div class="v2-lightbox__stage">
+        <button type="button" class="v2-lightbox__btn-icon" data-lb-prev aria-label="Предыдущее фото" style="position:absolute;left:14px;top:50%;transform:translateY(-50%);">←</button>
+        <img src="" alt="" data-lb-img>
+        <button type="button" class="v2-lightbox__btn-icon" data-lb-next aria-label="Следующее фото" style="position:absolute;right:14px;top:50%;transform:translateY(-50%);">→</button>
+      </div>
+      <div class="v2-lightbox__panel">
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;">
+            <span class="v2-version-pill" data-lb-cat>Студия «Трофей»</span>
+            <button type="button" class="v2-tab" data-lb-close style="min-height:36px;padding:0 12px;">Закрыть ✕</button>
+          </div>
+          <h3 data-lb-title style="font-size:26px;font-weight:500;line-height:1.2;margin:0 0 12px;">Название</h3>
+          <p data-lb-desc style="font-size:16px;line-height:1.6;color:var(--p-muted);margin:0;"></p>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;font-size:14px;color:var(--p-muted);padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid rgba(36,32,28,0.12);">
+            <span>Индивидуальный заказ · Цена по запросу</span>
+            <span data-lb-count>1 из 12</span>
+          </div>
+          <button type="button" class="btn btn--primary" data-lb-order style="width:100%;">Запросить расчёт этой работы</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="assets/system.js"></script>
+  <script type="module" src="assets/motion/motion.js"></script>
+  <script type="module" src="assets/layout/layout.js"></script>
+  <script src="assets/v2-app.js"></script>
+</body>
+</html>
