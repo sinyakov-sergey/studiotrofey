@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Таксидермия, мебель из меха и рогов, люстры и выделка шкур в Воронеже — Студия «Трофей»</title>
-  <meta name="description" content="Услуги студии «Трофей» в Воронеже с 1998 года: авторская мебель (кресла, диваны, столы из меха и рогов), люстры, светильники и бра из рогов, изготовление чучел животных и птиц, трофейные головы, выделка шкур и ковры." />
+  <meta name="description" content="Услуги студии «Трофей» в Воронеже с 1998 года: авторская мебель (кресла, диваны, столы из меха и рогов), люстры, торшеры, светильники и бра из рогов, изготовление чучел животных и птиц, трофейные головы, выделка шкур и ковры." />
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
@@ -66,7 +66,7 @@
   <main>
     <!-- PAGE HERO -->
     <section class="page-hero">
-      <img src="assets/img/taxidermy/furn-08.jpg" alt="Авторская охотничья мебель, таксидермия и люстры из рогов в Воронеже" class="page-hero__media" />
+      <img src="assets/img/taxidermy/sofa-wolf-new.jpg" alt="Авторская охотничья мебель, таксидермия и люстры из рогов в Воронеже" class="page-hero__media" />
       <div class="page-hero__overlay"></div>
       <div class="container page-hero__content">
         <div class="breadcrumbs">
@@ -81,7 +81,7 @@
           и таксидермия
         </h1>
         <p class="lead" style="margin-top: 1.5rem; max-width: 660px;">
-          Создаём авторские предметы для «мужского» интерьера — охотничьего зала, каминной комнаты и загородного дома: кресла, диваны, журнальные столы, люстры, светильники и бра из рогов и натуральных шкур, а также чучела зверей и птиц, трофейные головы и ковры.
+          Создаём авторские предметы для «мужского» интерьера — охотничьего зала, каминной комнаты и загородного дома: кресла, диваны, журнальные столы, люстры, торшеры, светильники и бра из рогов и натуральных шкур, а также чучела зверей и птиц, трофейные головы и ковры.
         </p>
         <div style="margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 0.75rem;">
           <a href="#furniture-lighting" class="btn btn-clay">Мебель, столы, люстры, бра</a>
@@ -93,7 +93,7 @@
     </section>
 
     <!-- СПЕЦИАЛЬНЫЙ РАЗДЕЛ: АВТОРСКАЯ МЕБЕЛЬ, СТОЛЫ, ЛЮСТРЫ, СВЕТИЛЬНИКИ, БРА -->
-    <section id="furniture-lighting" class="section section-chalk">
+    <section id="furniture-lighting" class="section section-chalk" data-filter-root>
       <div class="container">
         <div class="section-header reveal">
           <div>
@@ -110,15 +110,78 @@
           </div>
         </div>
 
-        <!-- 6 карточек реальных изделий мебели и света с точными описаниями -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Фильтр мебели и освещения">
+          <button type="button" class="filter-btn is-active" data-filter="all">Вся мебель и свет (15)</button>
+          <button type="button" class="filter-btn" data-filter="chairs-sofas">Кресла и диваны из меха и рогов</button>
+          <button type="button" class="filter-btn" data-filter="tables">Столы и журнальные столики</button>
+          <button type="button" class="filter-btn" data-filter="chandeliers">Люстры, торшеры, светильники, бра</button>
+        </div>
+
+        <!-- 15 карточек реальных изделий мебели и света с точными описаниями -->
         <div class="gallery-grid">
-          <!-- 1. Диван из шкур волка -->
-          <button type="button" class="gallery-item gallery-item--wide" data-lightbox-item
+          <!-- 1. Кресло из массива, рогов и меха медведя (анфас) -->
+          <button type="button" class="gallery-item gallery-item--contain-light" data-lightbox-item data-category="chairs-sofas"
+            data-title="Авторское тронное кресло из массива дерева, рогов и меха медведя" data-badge="Кресла из рогов и меха" data-sub="Рога лося и оленя · Натуральный мех медведя · Резной дуб"
+            data-desc="Эксклюзивное кресло ручной работы: подлокотники из оленьих рогов, основание из лосиных рогов («лопат»), резное навершие с двумя медведями и глубокая посадка в меху бурого медведя.">
+            <img src="assets/img/taxidermy/chair-antler-front.jpg" alt="Авторское кресло из массива дерева, рогов и меха медведя" loading="lazy" />
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__badge">Кресла</span>
+              <div class="gallery-item__info">
+                <div><h3 class="gallery-item__title">Кресло из рогов и меха медведя</h3><div class="gallery-item__sub">Вид анфас · Ручная резьба</div></div>
+                <span class="gallery-item__zoom">↗</span>
+              </div>
+            </div>
+          </button>
+
+          <!-- 2. Кресло из массива, рогов и меха медведя (3/4) -->
+          <button type="button" class="gallery-item gallery-item--contain-light" data-lightbox-item data-category="chairs-sofas"
+            data-title="Кресло из рогов лося и оленя с обивкой из меха медведя (профиль)" data-badge="Кресла из рогов и меха" data-sub="Анатомические подлокотники из рогов"
+            data-desc="Вид кресла в три четверти: видна пластика подлокотников из ветвистых оленьих рогов и массивная опора из рога лося.">
+            <img src="assets/img/taxidermy/chair-antler-side.jpg" alt="Кресло из рогов и меха медведя вид сбоку" loading="lazy" />
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__badge">Кресла</span>
+              <div class="gallery-item__info">
+                <div><h3 class="gallery-item__title">Кресло на рогах лося</h3><div class="gallery-item__sub">Вид в три четверти</div></div>
+                <span class="gallery-item__zoom">↗</span>
+              </div>
+            </div>
+          </button>
+
+          <!-- 3. Клубное кресло из бурого медведя -->
+          <button type="button" class="gallery-item gallery-item--contain-dark" data-lightbox-item data-category="chairs-sofas"
+            data-title="Клубное кресло из цельной шкуры бурого медведя" data-badge="Кресла из меха" data-sub="Объёмная голова и когти · Деревянный подиум"
+            data-desc="Статусное кресло для каминного зала или кабинета из цельной шкуры бурого медведя с объёмной ревущей головой и когтями на подлокотниках.">
+            <img src="assets/img/taxidermy/chair-bear-club.jpg" alt="Клубное кресло из шкуры бурого медведя" loading="lazy" />
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__badge">Кресла</span>
+              <div class="gallery-item__info">
+                <div><h3 class="gallery-item__title">Клубное кресло «Медведь»</h3><div class="gallery-item__sub">С объёмной головой и когтями</div></div>
+                <span class="gallery-item__zoom">↗</span>
+              </div>
+            </div>
+          </button>
+
+          <!-- 4. Высокое тронное кресло с медведем в полный рост -->
+          <button type="button" class="gallery-item gallery-item--contain-light" data-lightbox-item data-category="chairs-sofas"
+            data-title="Монументальное кресло-трон с бурым медведем в полный рост" data-badge="Кресла-троны" data-sub="Высокая спинка · Натуральная шкура медведя"
+            data-desc="Высокое тронное кресло с фигурой бурого медведя в полный рост, обнимающего спинку и подлокотники кресла.">
+            <img src="assets/img/taxidermy/chair-bear-tall.jpg" alt="Высокое кресло-трон с бурым медведем" loading="lazy" />
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__badge">Кресла-троны</span>
+              <div class="gallery-item__info">
+                <div><h3 class="gallery-item__title">Кресло-трон «Бурый медведь»</h3><div class="gallery-item__sub">Монументальный масштаб</div></div>
+                <span class="gallery-item__zoom">↗</span>
+              </div>
+            </div>
+          </button>
+
+          <!-- 5. Диван из шкур волка -->
+          <button type="button" class="gallery-item" data-lightbox-item data-category="chairs-sofas"
             data-title="Диван из натуральных шкур волка с объёмными головами" data-badge="Мягкая мебель" data-sub="Натуральные шкуры волка · Ручная работа"
             data-desc="Авторский диван для каминного зала или охотничьей гостиной, отделанный натуральными выделанными шкурами волка с объёмными таксидермическими головами на подлокотниках.">
-            <img src="assets/img/taxidermy/furn-06.jpg" alt="Диван из натуральных шкур волка с объёмными головами" loading="lazy" />
+            <img src="assets/img/taxidermy/sofa-wolf-new.jpg" alt="Диван из натуральных шкур волка с объёмными головами" loading="lazy" />
             <div class="gallery-item__overlay">
-              <span class="gallery-item__badge">Диваны и кресла</span>
+              <span class="gallery-item__badge">Диваны</span>
               <div class="gallery-item__info">
                 <div><h3 class="gallery-item__title">Диван из шкур волка</h3><div class="gallery-item__sub">Объёмные головы на подлокотниках</div></div>
                 <span class="gallery-item__zoom">↗</span>
@@ -126,99 +189,141 @@
             </div>
           </button>
 
-          <!-- 2. Комплект: стол с парой волков + кресло -->
-          <button type="button" class="gallery-item gallery-item--wide" data-lightbox-item
-            data-title="Журнальный стол со стеклянной столешницей и парой волков + кресло" data-badge="Комплекты мебели" data-sub="Массив дуба, закалённое стекло, чучела волков"
-            data-desc="Гарнитур для охотничьего зала: журнальный стол с овальной стеклянной столешницей и динамичной композицией из двух волков на дубовом подиуме в ансамбле с креслом из волчьих шкур.">
+          <!-- 6. Кресло из шкур волка -->
+          <button type="button" class="gallery-item" data-lightbox-item data-category="chairs-sofas"
+            data-title="Кресло из натуральных шкур волка" data-badge="Кресла" data-sub="В комплекте с диваном · Объёмные головы"
+            data-desc="Уютное глубокое кресло с обивкой из густого волчьего меха и объёмными головами на подлокотниках.">
+            <img src="assets/img/taxidermy/chair-wolf-new.jpg" alt="Кресло из натуральных шкур волка" loading="lazy" />
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__badge">Кресла</span>
+              <div class="gallery-item__info">
+                <div><h3 class="gallery-item__title">Кресло из шкур волка</h3><div class="gallery-item__sub">Гарнитур для каминной комнаты</div></div>
+                <span class="gallery-item__zoom">↗</span>
+              </div>
+            </div>
+          </button>
+
+          <!-- 7. Журнальный столик с бурым медведем на спине -->
+          <button type="button" class="gallery-item" data-lightbox-item data-category="tables"
+            data-title="Журнальный столик «Бурый медведь» со стеклянной столешницей" data-badge="Столы и столики" data-sub="Закалённое стекло на лапах медведя"
+            data-desc="Авторский журнальный столик: бурый медведь лежит на спине на деревянном медальоне и удерживает четырьмя лапами столешницу из закалённого стекла.">
+            <img src="assets/img/taxidermy/table-bear-glass.jpg" alt="Журнальный столик с бурым медведем на спине и стеклянной столешницей" loading="lazy" />
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__badge">Столы</span>
+              <div class="gallery-item__info">
+                <div><h3 class="gallery-item__title">Столик «Медведь со стеклом»</h3><div class="gallery-item__sub">Столешница на лапах</div></div>
+                <span class="gallery-item__zoom">↗</span>
+              </div>
+            </div>
+          </button>
+
+          <!-- 8. Круглый резной стол из дуба, рогов и копыт -->
+          <button type="button" class="gallery-item" data-lightbox-item data-category="tables"
+            data-title="Круглый резной охотничий стол из массива, рогов и копыт" data-badge="Столы" data-sub="Массив дерева с резьбой дубового листа · Рога и копыта"
+            data-desc="Круглый охотничий стол ручной работы: резная деревянная столешница с орнаментом из дубовых листьев и основание из оленьих рогов и ножек косули.">
+            <img src="assets/img/taxidermy/table-carved-full.jpg" alt="Круглый резной стол из массива дерева, рогов и копыт" loading="lazy" />
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__badge">Столы</span>
+              <div class="gallery-item__info">
+                <div><h3 class="gallery-item__title">Круглый резной стол с рогами</h3><div class="gallery-item__sub">Резной дуб, рога и копыта</div></div>
+                <span class="gallery-item__zoom">↗</span>
+              </div>
+            </div>
+          </button>
+
+          <!-- 9. Комплект: стол с парой волков + кресло -->
+          <button type="button" class="gallery-item" data-lightbox-item data-category="tables"
+            data-title="Журнальный стол со стеклянной столешницей и парой волков" data-badge="Столы и комплекты" data-sub="Массив дуба, закалённое стекло, чучела волков"
+            data-desc="Журнальный стол с овальной стеклянной столешницей и динамичной композицией из двух волков на дубовом подиуме в ансамбле с креслом из волчьих шкур.">
             <img src="assets/img/taxidermy/furn-08.jpg" alt="Журнальный стол с чучелами двух волков и кресло из шкур волка" loading="lazy" />
             <div class="gallery-item__overlay">
               <span class="gallery-item__badge">Столы и комплекты</span>
               <div class="gallery-item__info">
-                <div><h3 class="gallery-item__title">Стол с парой волков и кресло</h3><div class="gallery-item__sub">Стеклянная столешница · Массив дуба</div></div>
+                <div><h3 class="gallery-item__title">Стол с парой волков</h3><div class="gallery-item__sub">Стеклянная столешница · Массив дуба</div></div>
                 <span class="gallery-item__zoom">↗</span>
               </div>
             </div>
           </button>
 
-          <!-- 3. Кресло из шкур волка -->
-          <button type="button" class="gallery-item" data-lightbox-item
-            data-title="Кресло из натуральных шкур волка" data-badge="Кресла" data-sub="Натуральный мех · Объёмные головы"
-            data-desc="Уютное глубокое кресло с обивкой из густого волчьего меха и объёмными головами на подлокотниках — центральный акцент каминной зоны.">
-            <img src="assets/img/taxidermy/furn-07.jpg" alt="Кресло из натуральных шкур волка" loading="lazy" />
+          <!-- 10. Потолочная люстра-плафон в обрамлении оленьих рогов -->
+          <button type="button" class="gallery-item" data-lightbox-item data-category="chandeliers"
+            data-title="Потолочная люстра-плафон в обрамлении оленьих рогов" data-badge="Люстры и светильники" data-sub="Натуральные рога оленя · Дерево и матовый плафон"
+            data-desc="Авторская потолочная люстра с центральным матовым плафоном в венце из переплетённых натуральных оленьих рогов и дерева.">
+            <img src="assets/img/taxidermy/chandelier-antler-dome.jpg" alt="Потолочная люстра в обрамлении оленьих рогов" loading="lazy" />
             <div class="gallery-item__overlay">
-              <span class="gallery-item__badge">Кресла</span>
+              <span class="gallery-item__badge">Люстры</span>
               <div class="gallery-item__info">
-                <div><h3 class="gallery-item__title">Кресло из шкур волка</h3><div class="gallery-item__sub">Для каминной комнаты</div></div>
+                <div><h3 class="gallery-item__title">Потолочная люстра из рогов</h3><div class="gallery-item__sub">С центральным плафоном</div></div>
                 <span class="gallery-item__zoom">↗</span>
               </div>
             </div>
           </button>
 
-          <!-- 4. Стол с бурым медведем -->
-          <button type="button" class="gallery-item" data-lightbox-item
-            data-title="Журнальный стол со стеклянной столешницей и бурым медведем" data-badge="Столы" data-sub="Закалённое стекло · Бурый медведь"
-            data-desc="Эксклюзивный журнальный стол со стеклянной столешницей и полноразмерным чучелом бурого медведя на деревянном основании.">
-            <img src="assets/img/taxidermy/furniture-02.jpg" alt="Журнальный стол со стеклянной столешницей и бурым медведем" loading="lazy" />
-            <div class="gallery-item__overlay">
-              <span class="gallery-item__badge">Столы</span>
-              <div class="gallery-item__info">
-                <div><h3 class="gallery-item__title">Стол с бурым медведем</h3><div class="gallery-item__sub">Овальная стеклянная столешница</div></div>
-                <span class="gallery-item__zoom">↗</span>
-              </div>
-            </div>
-          </button>
-
-          <!-- 5. Столик с парой лис -->
-          <button type="button" class="gallery-item" data-lightbox-item
-            data-title="Кофейный столик со стеклянной столешницей и парой лис" data-badge="Столики" data-sub="Сюжетная композиция под стеклом"
-            data-desc="Компактный журнальный столик со стеклянной столешницей, резным деревянным основанием и парой рыжих лис.">
-            <img src="assets/img/taxidermy/furn-05.jpg" alt="Журнальный столик со стеклянной столешницей и парой лис" loading="lazy" />
-            <div class="gallery-item__overlay">
-              <span class="gallery-item__badge">Столики</span>
-              <div class="gallery-item__info">
-                <div><h3 class="gallery-item__title">Столик с парой лис</h3><div class="gallery-item__sub">Дерево и закалённое стекло</div></div>
-                <span class="gallery-item__zoom">↗</span>
-              </div>
-            </div>
-          </button>
-
-          <!-- 6. Подвесная люстра из рогов оленя -->
-          <button type="button" class="gallery-item" data-lightbox-item
-            data-title="Подвесная люстра на цепях из рогов благородного оленя" data-badge="Люстры и свет" data-sub="Натуральные рога · Латунные патроны-свечи"
+          <!-- 11. Подвесная люстра из рогов оленя на цепях -->
+          <button type="button" class="gallery-item" data-lightbox-item data-category="chandeliers"
+            data-title="Подвесная люстра на цепях из рогов благородного оленя" data-badge="Люстры и свет" data-sub="Натуральные рога · 6 ламп-свечей"
             data-desc="Многорожковая подвесная люстра из рогов благородного оленя на цепях со скрытой электропроводкой.">
             <img src="assets/img/taxidermy/light-service.jpg" alt="Подвесная люстра из рогов оленя на цепях" loading="lazy" />
             <div class="gallery-item__overlay">
-              <span class="gallery-item__badge">Люстры, светильники, бра</span>
+              <span class="gallery-item__badge">Люстры</span>
               <div class="gallery-item__info">
-                <div><h3 class="gallery-item__title">Люстра из рогов оленя</h3><div class="gallery-item__sub">6 свечей на цепях</div></div>
+                <div><h3 class="gallery-item__title">Люстра на цепях (6 свечей)</h3><div class="gallery-item__sub">Рога благородного оленя</div></div>
                 <span class="gallery-item__zoom">↗</span>
               </div>
             </div>
           </button>
 
-          <!-- 7. Подвесная люстра из рогов лося -->
-          <button type="button" class="gallery-item" data-lightbox-item
-            data-title="Подвесная люстра из натуральных рогов лося" data-badge="Люстры и свет" data-sub="Лосиные рога («лопаты») · Ручная работа"
-            data-desc="Монументальная потолочная люстра из широких лосиных рогов с лампами-свечами для деревянного сруба или охотничьего дома.">
-            <img src="assets/img/taxidermy/light-11.jpg" alt="Подвесная люстра из рогов лося" loading="lazy" />
+          <!-- 12. Напольный торшер-светильник из рогов -->
+          <button type="button" class="gallery-item gallery-item--contain-dark" data-lightbox-item data-category="chandeliers"
+            data-title="Напольный торшер-светильник из оленьих рогов с деревянным фонарём" data-badge="Торшеры и светильники" data-sub="Оленьи рога · Деревянный абажур"
+            data-desc="Высокий напольный торшер из переплетённых оленьих рогов с деревянным фонарём, дающим мягкий тёплый свет в каминной зоне.">
+            <img src="assets/img/taxidermy/floor-lamp-antler.jpg" alt="Напольный торшер из оленьих рогов" loading="lazy" />
             <div class="gallery-item__overlay">
-              <span class="gallery-item__badge">Люстры, светильники, бра</span>
+              <span class="gallery-item__badge">Торшеры</span>
               <div class="gallery-item__info">
-                <div><h3 class="gallery-item__title">Люстра из рогов лося</h3><div class="gallery-item__sub">Для загородного дома и сруба</div></div>
+                <div><h3 class="gallery-item__title">Напольный торшер из рогов</h3><div class="gallery-item__sub">С деревянным фонарём</div></div>
                 <span class="gallery-item__zoom">↗</span>
               </div>
             </div>
           </button>
 
-          <!-- 8. Зеркало и настенный декор из рогов -->
-          <button type="button" class="gallery-item" data-lightbox-item
-            data-title="Интерьерное зеркало в раме из белых оленьих рогов" data-badge="Светильники, бра и декор" data-sub="Оленьи рога · Белое исполнение"
-            data-desc="Зеркало в объёмном обрамлении из оленьих рогов. Выполняем люстры, настенные бра, вешалки и зеркала в натуральном или белом цвете.">
-            <img src="assets/img/taxidermy/light-09.jpg" alt="Зеркало в раме из белых оленьих рогов" loading="lazy" />
+          <!-- 13. Настенное бра с подсветкой из рога лося -->
+          <button type="button" class="gallery-item" data-lightbox-item data-category="chandeliers"
+            data-title="Настенное бра с тёплой подсветкой из рога лося" data-badge="Бра и светильники" data-sub="Рог лося · Контурный настенный свет"
+            data-desc="Атмосферное настенное бра из натурального рога лося с мягким тёплым свечением на стену.">
+            <img src="assets/img/taxidermy/sconce-moose-lit.jpg" alt="Настенное бра с подсветкой из рога лося" loading="lazy" />
             <div class="gallery-item__overlay">
-              <span class="gallery-item__badge">Интерьер из рогов</span>
+              <span class="gallery-item__badge">Настенные бра</span>
               <div class="gallery-item__info">
-                <div><h3 class="gallery-item__title">Зеркало в раме из рогов</h3><div class="gallery-item__sub">В комплекте с белой люстрой</div></div>
+                <div><h3 class="gallery-item__title">Бра из рога лося</h3><div class="gallery-item__sub">Тёплая контурная подсветка</div></div>
+                <span class="gallery-item__zoom">↗</span>
+              </div>
+            </div>
+          </button>
+
+          <!-- 14. Настенное бра-факел из резного дерева и меха -->
+          <button type="button" class="gallery-item gallery-item--contain-light" data-lightbox-item data-category="chandeliers"
+            data-title="Настенное бра-факел из резного дуба и лисьей лапы" data-badge="Бра и светильники" data-sub="Ручная резьба по дереву · Дубовые листья"
+            data-desc="Авторский настенный светильник-факел на резном дубовом щите с декором из натурального меха.">
+            <img src="assets/img/taxidermy/sconce-torch-carved.jpg" alt="Настенное бра-факел из резного дуба" loading="lazy" />
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__badge">Настенные бра</span>
+              <div class="gallery-item__info">
+                <div><h3 class="gallery-item__title">Бра-факел на резном щите</h3><div class="gallery-item__sub">Массив дуба и мех</div></div>
+                <span class="gallery-item__zoom">↗</span>
+              </div>
+            </div>
+          </button>
+
+          <!-- 15. Настольный подсвечник из массива и ножек косули -->
+          <button type="button" class="gallery-item gallery-item--contain-light" data-lightbox-item data-category="chandeliers"
+            data-title="Настольный подсвечник из резного дерева и ножек косули" data-badge="Светильники и декор" data-sub="Точёный массив дерева · Копыта косули"
+            data-desc="Кабинетный настольный подсвечник из полированного дерева и трёх ножек косули.">
+            <img src="assets/img/taxidermy/candlestick-roe.jpg" alt="Настольный подсвечник из дерева и ножек косули" loading="lazy" />
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__badge">Декор и свет</span>
+              <div class="gallery-item__info">
+                <div><h3 class="gallery-item__title">Охотничий подсвечник</h3><div class="gallery-item__sub">Массив дерева и косуля</div></div>
                 <span class="gallery-item__zoom">↗</span>
               </div>
             </div>
@@ -245,16 +350,16 @@
           <article class="service-card reveal">
             <div class="service-card__media">
               <span class="service-card__num">01 / МЕБЕЛЬ ИЗ МЕХА И РОГОВ</span>
-              <img src="assets/img/taxidermy/furn-06.jpg" alt="Диваны, кресла и столы из натурального меха и рогов" loading="lazy" />
+              <img src="assets/img/taxidermy/sofa-wolf-new.jpg" alt="Диваны, кресла и столы из натурального меха и рогов" loading="lazy" />
             </div>
             <div class="service-card__body">
               <h3 class="service-card__title">Кресла, диваны и&nbsp;журнальные столы</h3>
               <p class="service-card__desc">
-                Авторская мебель для охотничьего зала, каминной комнаты и загородного дома. Обивка натуральными шкурами медведя, волка и лисы, декор из рогов и журнальные столы со стеклянными столешницами и таксидермией.
+                Авторская мебель для охотничьего зала, каминной комнаты и загородного дома. Обивка натуральными шкурами медведя и волка, каркасы из рогов, резные дубовые столы и журнальные столики со стеклянными столешницами.
               </p>
               <ul class="service-card__list">
                 <li>Диваны и глубокие кресла из шкур волка и медведя с объёмными головами</li>
-                <li>Журнальные и кофейные столы из массива дерева, рогов и стекла</li>
+                <li>Журнальные и резные столы из массива дерева, рогов и закалённого стекла</li>
                 <li>Сборка полного гарнитура: диван + кресла + столик</li>
               </ul>
               <div class="service-card__footer">
@@ -267,22 +372,22 @@
           <!-- 2. Люстры, светильники, бра, вешалки -->
           <article class="service-card reveal">
             <div class="service-card__media">
-              <span class="service-card__num">02 / ЛЮСТРЫ, СВЕТИЛЬНИКИ, БРА</span>
-              <img src="assets/img/taxidermy/light-service.jpg" alt="Люстры, светильники, бра и вешалки из рогов" loading="lazy" />
+              <span class="service-card__num">02 / ЛЮСТРЫ, ТОРШЕРЫ, БРА</span>
+              <img src="assets/img/taxidermy/chandelier-antler-dome.jpg" alt="Люстры, торшеры, светильники, бра и вешалки из рогов" loading="lazy" />
             </div>
             <div class="service-card__body">
-              <h3 class="service-card__title">Люстры, светильники, бра и&nbsp;предметы интерьера из рогов</h3>
+              <h3 class="service-card__title">Люстры, торшеры, светильники, бра и&nbsp;вешалки из рогов</h3>
               <p class="service-card__desc">
-                Ручная сборка многоярусных и одноярусных подвесных люстр, настенных бра, торшеров, вешалок из рогов и копыт, рам для зеркал, резных часов и композиций с клыками и черепами.
+                Ручная сборка потолочных и подвесных люстр, напольных торшеров, настенных бра с мягкой подсветкой, резных дубовых вешалок, подсвечников, рам для зеркал и часов.
               </p>
               <ul class="service-card__list">
-                <li>Подвесные люстры и настенные бра из рогов лося, марала, оленя и косули</li>
-                <li>Вешалки, подставки, резные часы и зеркала в охотничьем стиле</li>
-                <li>Выварка, отбеливание и монтаж черепов и клыков на резные щиты</li>
+                <li>Потолочные люстры-плафоны и подвесные люстры на цепях из рогов</li>
+                <li>Напольные торшеры, настенные бра-факелы и подсвечники</li>
+                <li>Резные настенные вешалки из дуба, рогов и копыт косули</li>
               </ul>
               <div class="service-card__footer">
                 <span class="price-tag">Цена по запросу</span>
-                <a href="#contact-section" class="link-arrow" data-order-service="Люстра, светильники, бра или предметы интерьера из рогов">Запросить расчёт →</a>
+                <a href="#contact-section" class="link-arrow" data-order-service="Люстра, торшер, светильники или бра из рогов">Запросить расчёт →</a>
               </div>
             </div>
           </article>
@@ -322,9 +427,9 @@
                 Ключевая часть трофейного искусства и самый выразительный настенный декор в охотничьем стиле. Оформляем головы по плечи на деревянных медальонах-щитах классической и авторской формы.
               </p>
               <ul class="service-card__list">
-                <li>Лось, благородный и пятнистый олень, косуля, кабан (вепрь), волк</li>
+                <li>Лось, благородный и пятнистый олень, косуля, кабан (вепрь), волк, барсук</li>
                 <li>Медальоны из массива дерева с ручной резьбой (дубовый лист)</li>
-                <li>Реставрация и обновление старых охотничьих трофеев</li>
+                <li>Выварка, отбеливание и монтаж черепов и клыков на резные щиты</li>
               </ul>
               <div class="service-card__footer">
                 <span class="price-tag">Цена по запросу</span>
@@ -382,7 +487,7 @@
       </div>
     </section>
 
-    <!-- ПАМЯТКА ОХОТНИКУ (БЕЗ РЫБ) -->
+    <!-- ПАМЯТКА ОХОТНИКУ -->
     <section id="hunter-memo" class="section section-chalk">
       <div class="container">
         <div class="memo-box reveal">
@@ -561,7 +666,7 @@
         <div>
           <div style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 1rem; margin-bottom: 1rem; border-bottom: 1px solid var(--line);">
             <span class="mono" style="color: var(--clay);">Цена по запросу</span>
-            <span class="mono" style="color: var(--ink-muted);" data-lb-counter>01 / 08</span>
+            <span class="mono" style="color: var(--ink-muted);" data-lb-counter>01 / 15</span>
           </div>
           <button type="button" class="btn btn-primary" style="width: 100%;" data-lb-order>Запросить расчёт похожей работы</button>
         </div>
